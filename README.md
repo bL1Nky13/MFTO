@@ -34,4 +34,3 @@ Consider a software change. A person defines the problem and the acceptance crit
 
 **Ovidiu Maftei — Founder, MFTO**<br>
 [Official English overview](https://workstation.mfto.ro/en/) · [Animated MFTO symbol](assets/MFTO.png)
-
